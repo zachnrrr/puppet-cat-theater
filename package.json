@@ -1,0 +1,27 @@
+{
+  "name": "virtual-cat-theater",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host",
+    "dev:server": "bun run --hot server/index.ts",
+    "build": "tsc && vite build",
+    "test": "bun test",
+    "lint": "oxlint",
+    "format": "oxfmt"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.98.0",
+    "@elevenlabs/elevenlabs-js": "^2.49.1",
+    "@mediapipe/hands": "^0.4.1675469240",
+    "three": "^0.184.0"
+  },
+  "devDependencies": {
+    "@types/bun": "latest",
+    "@types/three": "^0.184.1",
+    "oxfmt": "^0.51.0",
+    "oxlint": "^1.66.0",
+    "typescript": "^6.0.3",
+    "vite": "^8.0.14"
+  }
+}

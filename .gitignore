@@ -76,3 +76,12 @@ web_modules/
 # OS files
 .DS_Store
 Thumbs.db
+
+# Build outputs
+dist/
+dist
+
+# Bun specific
+.bun-cache/
+bun.lock
+
